@@ -45,7 +45,12 @@ def main():
             '<p>Tell us the dates, destinations and travellers you have in mind.</p>'
             '<a href="contact.html">Start a conversation →</a></div>'
             '<a class="journal-back" href="journal.html">← Explore more stories</a></div></article>')
-        (ROOT / page).write_text(before + '<main>' + article + '</main>' + after, encoding="utf-8")
+        head = re.sub(r"<title>.*?</title>", lambda _: "<title>" + esc(title)
+                      + " | Pacific World Travel</title>", before, count=1, flags=re.S)
+        head = re.sub(r'<meta name="description" content="[^"]*">',
+                      lambda _: '<meta name="description" content="' + esc(description) + '">',
+                      head, count=1)
+        (ROOT / page).write_text(head + '<main>' + article + '</main>' + after, encoding="utf-8")
         cards.append('<a class="journal-card" href="' + esc(page) + '">'
             '<img loading="lazy" src="' + esc(photo) + '" alt="' + esc(title) + '">'
             '<span class="tag">' + esc(category) + '</span><h2>' + esc(title) + '</h2>'
