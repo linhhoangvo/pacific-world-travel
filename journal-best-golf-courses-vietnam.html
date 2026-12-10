@@ -22,12 +22,17 @@
       "publisher": {
         "@type": "Organization",
         "name": "Pacific World Travel",
-        "url": "https://pacificworldtravel.com/"
+        "url": "https://pacificworldtravel.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://pacificworldtravel.com/pacific-world-logo-white.svg"
+        }
       },
       "image": "https://pacificworldtravel.com/golf-course-hoiana-shores.jpg",
       "about": {
         "@id": "https://pacificworldtravel.com/journal-best-golf-courses-vietnam.html#course-list"
-      }
+      },
+      "datePublished": "2026-11-02"
     },
     {
       "@type": "ItemList",
@@ -40,8 +45,8 @@
           "position": 1,
           "item": {
             "@type": "GolfCourse",
-            "name": "Hoiana Shores Golf Club",
-            "url": "https://www.hoiana.com/golf/golf-course"
+            "name": "Hoiana Shores Golf Club, near Hoi An",
+            "url": "https://pacificworldtravel.com/journal-best-golf-courses-vietnam.html#hoiana-shores-golf-club-near-hoi-an"
           }
         },
         {
@@ -49,8 +54,8 @@
           "position": 2,
           "item": {
             "@type": "GolfCourse",
-            "name": "Ba Na Hills Golf Club",
-            "url": "https://banahillsgolf.com/"
+            "name": "Ba Na Hills Golf Club, Da Nang",
+            "url": "https://pacificworldtravel.com/journal-best-golf-courses-vietnam.html#ba-na-hills-golf-club-da-nang"
           }
         },
         {
@@ -58,8 +63,8 @@
           "position": 3,
           "item": {
             "@type": "GolfCourse",
-            "name": "BRG Legend Hill Golf Resort",
-            "url": "http://legendhillcountryclub.vn/1/181/Legend-Hill-Country-Club"
+            "name": "BRG Legend Hill Golf Resort, near Hanoi",
+            "url": "https://pacificworldtravel.com/journal-best-golf-courses-vietnam.html#brg-legend-hill-golf-resort-near-hanoi"
           }
         },
         {
@@ -67,8 +72,8 @@
           "position": 4,
           "item": {
             "@type": "GolfCourse",
-            "name": "Chi Linh Golf Club",
-            "url": "https://chilinhgolf.com/en"
+            "name": "Chi Linh Golf Club, Hai Phong (former Hai Duong area)",
+            "url": "https://pacificworldtravel.com/journal-best-golf-courses-vietnam.html#chi-linh-golf-club-former-hai-duong-area"
           }
         },
         {
@@ -77,7 +82,7 @@
           "item": {
             "@type": "GolfCourse",
             "name": "The Bluffs Grand Ho Tram",
-            "url": "https://thebluffshotram.com/bluffs_course/"
+            "url": "https://pacificworldtravel.com/journal-best-golf-courses-vietnam.html#the-bluffs-grand-ho-tram"
           }
         },
         {
@@ -85,8 +90,8 @@
           "position": 6,
           "item": {
             "@type": "GolfCourse",
-            "name": "Vietnam Golf & Country Club – East Course",
-            "url": "https://www.vietnamgolfcc.com/en/east-course-rules.html"
+            "name": "Vietnam Golf & Country Club, Ho Chi Minh City",
+            "url": "https://pacificworldtravel.com/journal-best-golf-courses-vietnam.html#vietnam-golf-country-club-ho-chi-minh-city"
           }
         }
       ]
@@ -102,7 +107,7 @@
           "name": "What are the best months to play golf in Vietnam?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "March–April is a good starting point for a multi-region golf trip. For Hanoi, also consider October–November. For Ho Chi Minh City and Ho Tram, December–April is generally drier. On the Central Coast, leave flexibility during autumn, when storms and heavy rain can affect play."
+            "text": "March–April is a good starting point for a multi-region golf trip. For Hanoi, also consider October–November. For Ho Chi Minh City and Ho Tram, December–April is generally drier. On the Central Coast, February to August is best for golf. September to December is the wettest period. Vietnam Tourism weather guide"
           }
         },
         {
@@ -110,7 +115,7 @@
           "name": "Can visitors play golf in Vietnam?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Many clubs take advance visitor bookings, including Vietnam Golf & Country Club through its visitor channel. Access and tee times can vary by day, competition and member allocation. Confirm handicap requirements and request adjacent starts before building the rest of the itinerary."
+            "text": "Many clubs take advance visitor bookings, including Vietnam Golf & Country Club through the club’s reception. Access and tee times can vary by day, competition and member allocation. Confirm handicap requirements and request adjacent starts before building the rest of the itinerary."
           }
         },
         {
@@ -126,7 +131,7 @@
           "name": "How many rounds should I plan for a week?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Three or four rounds work well for most groups in a seven-day itinerary. Three gives you more time for meetings, sightseeing and transfers. Four works if golfers want a fuller schedule and can travel between no more than two main bases."
+            "text": "The full seven-day programme includes four rounds, including The Bluffs on day six. Corporate groups that keep day five free for client meetings still play three. The early nine on day seven is optional and sits outside that round count."
           }
         },
         {
@@ -169,6 +174,27 @@
   .golf-photo-row{margin:1.15rem 0 1.75rem}
   table,td,th{border:0}
   @media(min-width:650px){.golf-photo-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+}
+.journal-relaunch .itinerary-table {
+  width: 100%;
+  min-width: 0;
+}
+.journal-relaunch .itinerary-table :is(th, td):first-child {
+  width: 80px;
+  white-space: nowrap;
+}
+.journal-relaunch .golf-article .itinerary-link {
+  display: inline-block;
+  padding: .3rem .65rem;
+  border-radius: .25rem;
+  background: #254138;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: underline;
+}
+.journal-relaunch .golf-article .itinerary-link:focus-visible {
+  outline: 2px solid #254138;
+  outline-offset: 3px;
 }
 </style>
 </head><body class="journal-page"><header class="site-header"><a class="brand" href="index.html" aria-label="Pacific World Travel home"><span class="brand-mark">PW</span><span class="brand-copy"><strong>PACIFIC WORLD</strong><small>TRAVEL</small></span></a><nav class="desktop-nav" aria-label="Main navigation"><a href="corporate-executive-travel.html">Business Travel</a><a href="golf-holidays-journeys.html">Golf Travel</a><a href="destinations.html">Destinations</a><a href="meetings-conferences.html">MICE & Events</a><a href="journal.html">Journal</a><a href="who-we-are.html">About</a></nav><a class="outline-btn header-cta" href="contact.html">Talk to us</a><button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button></header><main class="journal-relaunch wrap"><article class="golf-article"><a href="journal.html">← Back to the Journal</a>
@@ -237,7 +263,7 @@ at a glance</h2>
 <td>Independent Golf Course Services (IGCS)</td>
 <td>A full day of inland golf</td>
 <td>Cat Bi (HPH) is a regional option. Noi Bai (HAN) serves Hanoi</td>
-<td>From Cat Bi [VERIFY]. From central Hanoi, allow about 90 min</td>
+<td>From central Hanoi, allow about 90 min</td>
 </tr>
 <tr class="odd">
 <td>The Bluffs Grand Ho Tram</td>
@@ -245,7 +271,7 @@ at a glance</h2>
 <td>Greg Norman</td>
 <td>Experienced players and a coastal stay</td>
 <td>Tan Son Nhat (SGN) for city-based itineraries</td>
-<td>Roughly 2–3 hours from SGN [VERIFY for your date]</td>
+<td>About 2–3 hours by road from central Ho Chi Minh City, depending on traffic</td>
 </tr>
 <tr class="even">
 <td>Vietnam Golf &amp; Country Club · East Course</td>
@@ -270,9 +296,7 @@ coastal Cửa Đại par four and the 17th, named Cham, are two holes to look
 up before you play.</p>
 <p>Hoiana suits players who enjoy links-style golf and small groups
 travelling with non-golfers. First-time visitors with mixed handicaps
-should choose tees that leave manageable approach shots. March and April
-are good months to plan around, with early starts worth considering as
-summer heats up. Book visitor rounds in advance. The club lists a
+should choose tees that leave manageable approach shots. Best from February to August; September to December is the wettest period on the Central Coast. Consider an early start in the hotter months. Book visitor rounds in advance. The club lists a
 private caddie and shared buggy in its published golf arrangements. <a
 href="https://www.hoiana.com/golf/golf-course">Official course guide</a>
 · <a href="https://www.hoiana.com/golf/rates-offers">Club booking
@@ -283,7 +307,7 @@ project profile</a></p>
 the evening free for dinner together in Hoi An Ancient Town.</p>
 <h3 id="ba-na-hills-golf-club-da-nang">Ba Na Hills Golf Club, Da
 Nang</h3>
-<figure class="golf-photo"><img src="golf-da-nang.jpg" alt="Golf course in Da Nang, Vietnam" width="800" height="533" loading="lazy" decoding="async"><figcaption>Golf in Da Nang</figcaption></figure>
+<figure class="golf-photo"><img src="golf-da-nang.jpg" alt="Golf green beside a pond, with sand bunkers and wooded hills beyond" width="800" height="533" loading="lazy" decoding="async"><figcaption>Golf in Da Nang</figcaption></figure>
 <p><strong>Luke Donald with IMG · Opened in 2016 · 18 holes · Par
 72.</strong> Set in the foothills inland from Da Nang, Ba Na Hills is
 around 30–45 minutes from the airport. Elevation changes complicate club
@@ -291,8 +315,7 @@ selection. The signature 16th drops steeply towards an island green,
 making it a good example of why a caddie’s yardage advice can help, even
 when you know your own distances well.</p>
 <p>This course suits mixed-handicap groups who want a different test
-from the coast. March and April are useful starting points for daytime
-play. The club lights all 18 holes and lists evening play on selected
+from the coast. Best from February to August; September to December is the wettest period on the Central Coast. The club lights all 18 holes and lists evening play on selected
 days. Visitors should reserve ahead and confirm the evening start,
 caddie and buggy arrangements, and expected finish before committing to
 dinner or the return car. <a
@@ -307,15 +330,13 @@ lights.</p>
 <h3 id="brg-legend-hill-golf-resort-near-hanoi">BRG Legend Hill Golf
 Resort, near Hanoi</h3>
 <figure class="golf-photo"><img src="BRG%20Legend%20Hill%20Golf%20Resort.jpg" alt="Fairways at BRG Legend Hill Golf Resort near Hanoi" width="800" height="533" loading="lazy" decoding="async"><figcaption>BRG Legend Hill Golf Resort</figcaption></figure>
-<p><strong>Nicklaus Design · Opened in 2015 · 18 holes · Par 72 [VERIFY
-against the club’s current scorecard].</strong> Legend Hill is in the
+<p><strong>Nicklaus Design · Opened in 2015 · 18 holes.</strong> Legend Hill is in the
 Soc Son foothills north of Hanoi. The club puts it about 10 minutes by
 road from Noi Bai International Airport. Each of its 18 holes has
 <strong>two separate putting greens</strong>, giving the course 36
 greens in all. The green selected for play can change the approach
 distance, angle and bunkers you need to consider.</p>
-<p>For a first visit, ask which greens are in play. A specific
-signature-hole designation needs club confirmation [VERIFY]. Legend Hill
+<p>For a first visit, ask which greens are in play. Legend Hill
 suits client golf and groups with a dedicated day in a Hanoi business
 itinerary. Aim for March–April or October–November. Request a visitor
 tee time in advance and ask how caddies and shared buggies are booked
@@ -326,14 +347,9 @@ href="https://nicklausdesign.com/course/legend-hill-golf-resort/">Nicklaus
 Design project profile</a></p>
 <p><strong>Pacific World tip</strong> — Keep the round separate from an
 international departure and arrange lunch before returning to Hanoi.</p>
-<h3 id="chi-linh-golf-club-former-hai-duong-area">Chi Linh Golf Club,
-former Hai Duong area</h3>
+<h3 id="chi-linh-golf-club-former-hai-duong-area">Chi Linh Golf Club, Hai Phong (former Hai Duong area)</h3>
 <p><strong>Independent Golf Course Services · First 18 holes opened in
-2003, expanded in 2008 · 27 holes · Par for your assigned pairing
-[VERIFY].</strong> Chi Linh lies east of Hanoi on the route towards Ha
-Long. The club lists its address in present-day Hai Phong. Cat Bi
-Airport is a regional option, although Hanoi-based groups often approach
-by road from the capital. Allow about 90 minutes from central Hanoi and
+2003, expanded in 2008 · 27 holes.</strong> Par depends on which two nines you play. Chi Linh lies east of Hanoi on the route towards Ha Long. The club’s address now shows Hai Phong because Hai Duong province merged into Hai Phong in 2025. Allow about 90 minutes from central Hanoi and
 confirm the departure time with your driver.</p>
 <p>Chi Linh’s fairways work around a valley, hills and natural water.
 The club highlights the par-five 9C, which is worth asking about when
@@ -349,13 +365,12 @@ href="https://chilinhgolf.com/ghe-tham-chilinh-golf-va-trai-nghiem-ho-9c-par-5-v
 Long, arrange luggage transport in advance and continue east after
 lunch.</p>
 <h2 id="southern-vietnam">Southern Vietnam</h2>
-<figure class="golf-photo"><img src="golf.jpg" alt="Golf course landscape from the Southern Vietnam golf guide" width="800" height="533" loading="lazy" decoding="async"><figcaption>Southern Vietnam golf</figcaption></figure>
+<figure class="golf-photo"><img src="golf.jpg" alt="Aerial view of a golf fairway with white bunkers beside a lake and bay" width="800" height="533" loading="lazy" decoding="async"><figcaption>Southern Vietnam golf</figcaption></figure>
 <h3 id="the-bluffs-grand-ho-tram">The Bluffs Grand Ho Tram</h3>
 <p><strong>Greg Norman · Opened in 2014 · 18 holes · Par 71.</strong>
 The course sits in Ho Tram on the coast in the former Ba Ria–Vung Tau
 area. Use Tan Son Nhat for a Ho Chi Minh City-based programme and treat
-the drive as a separate leg. Confirm the road transfer once you have an
-airport terminal, hotel address or meeting venue.</p>
+the drive as a separate leg. About 2–3 hours by road from central Ho Chi Minh City, depending on traffic.</p>
 <p>The Bluffs runs through exposed coastal dunes and rewards players who
 can control trajectory in the wind. The club’s hole-by-hole guide notes
 that the opening par four shares a fairway with the ninth. The exposed
@@ -367,9 +382,7 @@ href="https://thebluffshotram.com/bluffs_course/">Official hole-by-hole
 guide</a> · <a
 href="https://thebluffshotram.com/vi/greg-normans-bluffs-ho-tram-strip-officially-opens-2/">Club
 opening announcement</a></p>
-<p><strong>Pacific World tip</strong> — Travel to Ho Tram after the
-final day of city meetings, stay overnight and play the next
-morning.</p>
+<p><strong>Pacific World tip</strong> — Transfer to Ho Tram after breakfast, play The Bluffs in the afternoon and stay overnight on the coast.</p>
 <h3 id="vietnam-golf-country-club-ho-chi-minh-city">Vietnam Golf &amp;
 Country Club, Ho Chi Minh City</h3>
 <p><strong>East Course: Lee Trevino · Opened in September 1997 · 18
@@ -385,16 +398,14 @@ tee times for a corporate group. December–April is generally drier.
 Confirm your East Course allocation, caddie booking and buggy
 inclusions. <a
 href="https://www.vietnamgolfcc.com/en/east-course-rules.html">East
-Course scorecard</a> · <a
-href="https://vietnamgolfcc.com/en/member/login.html">Visitor
-booking</a> · <a href="https://www.vietnamgolfcc.com/en/about.html">Club
+Course scorecard</a> · <a href="https://www.vietnamgolfcc.com/en/contact">Club reception and visitor enquiries</a> · <a href="https://www.vietnamgolfcc.com/en/about.html">Club
 history</a></p>
 <p><strong>Pacific World tip</strong> — Use a weekday morning slot when
 available and leave a traffic buffer before an afternoon
 appointment.</p>
 <h2 id="how-to-choose-the-right-course">How to choose the right
 course</h2>
-<figure class="golf-photo"><img src="golf%20courses%20in%20Vietnam.jpg" alt="Vietnam golf course landscape from the planning guide" width="800" height="533" loading="lazy" decoding="async"><figcaption>Planning a round in Vietnam</figcaption></figure>
+<figure class="golf-photo"><img src="golf%20courses%20in%20Vietnam.jpg" alt="Striped golf fairway with sand bunkers, trees and mountains in the distance" width="800" height="533" loading="lazy" decoding="async"><figcaption>Planning a round in Vietnam</figcaption></figure>
 <p><strong>For a first golf trip</strong>, use Da Nang or Hoi An as one
 base. Hoiana Shores and Ba Na Hills are close enough to combine without
 changing hotels and offer two distinct styles of play. <strong>For
@@ -413,11 +424,7 @@ href="meetings-conferences.html">Plan a
 corporate golf incentive</a></p>
 <h2 id="sample-7-day-vietnam-golf-itinerary">Sample 7-day Vietnam golf
 itinerary</h2>
-<div class="table-scroll" role="region" tabindex="0" aria-label="Seven-day itinerary"><table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
-</colgroup>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Seven-day itinerary"><table class="itinerary-table">
 <thead>
 <tr class="header">
 <th>Day</th>
@@ -452,33 +459,28 @@ day for client meetings.</td>
 </tr>
 <tr class="even">
 <td>6</td>
-<td>Transfer to Ho Tram for The Bluffs. Leave the evening open and stay
-on the coast.</td>
+<td>Transfer to Ho Tram after breakfast (about 2–3 hours by road). Play The Bluffs in the afternoon and stay overnight on the coast.</td>
 </tr>
 <tr class="odd">
 <td>7</td>
-<td>Return to Ho Chi Minh City or Tan Son Nhat with a generous departure
-buffer.</td>
+<td>Optional early nine or a beach morning, then transfer to Tan Son Nhat with a generous departure buffer.</td>
 </tr>
 </tbody>
 </table></div>
-<p>Keeping day five free for meetings gives corporate groups three
-rounds. <a
-href="golf-holidays-journeys.html">Explore
-tailor-made golf holidays in Vietnam</a></p>
+<p>The full programme includes four rounds. Keep day five free for client meetings and corporate groups still play three.</p>
+<p><a class="itinerary-link" href="golf-holidays-journeys.html">Explore tailor-made golf holidays in Vietnam</a>.</p>
 <h2 id="faq">FAQ</h2>
 <h3 id="what-are-the-best-months-to-play-golf-in-vietnam">What are the
 best months to play golf in Vietnam?</h3>
 <p>March–April is a good starting point for a multi-region golf trip.
 For Hanoi, also consider October–November. For Ho Chi Minh City and Ho
-Tram, December–April is generally drier. On the Central Coast, leave
-flexibility during autumn, when storms and heavy rain can affect play.
+Tram, December–April is generally drier. On the Central Coast, February to August is best for golf. September to December is the wettest period.
 <a href="https://www.vietnamtourism.com/en/weather">Vietnam Tourism
 weather guide</a></p>
 <h3 id="can-visitors-play-golf-in-vietnam">Can visitors play golf in
 Vietnam?</h3>
 <p>Many clubs take advance visitor bookings, including Vietnam Golf
-&amp; Country Club through its visitor channel. Access and tee times can
+&amp; Country Club through the club’s reception. Access and tee times can
 vary by day, competition and member allocation. Confirm handicap
 requirements and request adjacent starts before building the rest of the
 itinerary.</p>
@@ -490,10 +492,7 @@ gratuities. For groups, agree in advance whether players tip
 individually or the organiser handles gratuities together.</p>
 <h3 id="how-many-rounds-should-i-plan-for-a-week">How many rounds should
 I plan for a week?</h3>
-<p>Three or four rounds work well for most groups in a seven-day
-itinerary. Three gives you more time for meetings, sightseeing and
-transfers. Four works if golfers want a fuller schedule and can travel
-between no more than two main bases.</p>
+<p>The full seven-day programme includes four rounds, including The Bluffs on day six. Corporate groups that keep day five free for client meetings still play three. The early nine on day seven is optional and sits outside that round count.</p>
 <h3 id="can-i-play-night-golf-in-vietnam">Can I play night golf in
 Vietnam?</h3>
 <p>Yes. Ba Na Hills lights all 18 holes and offers evening play on
