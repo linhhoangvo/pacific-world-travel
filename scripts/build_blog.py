@@ -57,10 +57,9 @@ def main():
         key = ("golf" if "golf" in label else "mice"
                if any(term in label for term in ("meeting", "incentive", "mice", "event", "retreat"))
                else "business")
-        service = {"golf": "Golf Travel", "business": "Business Travel", "mice": "MICE & Incentives"}[key]
         cards[key].append(
             f'<article class="card"><figure><img loading="lazy" src="{esc(photo)}" alt="{esc(title)}" width="800" height="533"></figure>'
-            f'<div class="card-copy"><p class="eyebrow">{esc(service)}</p><h3><a href="{esc(page)}">{esc(title)}</a></h3>'
+            f'<div class="card-copy"><h3><a href="{esc(page)}">{esc(title)}</a></h3>'
             f'<p>{esc(description)}</p><a class="story-link" href="{esc(page)}">Read {esc(title)} →</a></div></article>')
     for key, entries in cards.items():
         anchor = f"<!-- CMS {key.upper()} CARDS -->"
