@@ -92,6 +92,7 @@
   margin-block: 1.8em .55em;
   font-size: clamp(1.25rem, 2.25vw, 1.7rem);
 }
+.golf-guide-page .golf-article :is(p, li) { font-size: 1.0625rem; line-height: 1.65; }
 .golf-guide-page .golf-article p { max-width: 720px; margin-block: 0 1.1em; }
 .golf-guide-page .golf-article .article-byline {
   padding-bottom: .85rem;
