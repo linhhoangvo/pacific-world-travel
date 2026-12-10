@@ -14,7 +14,7 @@
     {
       "@type": "CollectionPage",
       "@id": "https://pacificworldtravel.com/journal.html",
-      "name": "Vietnam Golf, Business Travel & Incentive Journal",
+      "name": "Vietnam Travel Journal",
       "description": "Practical Vietnam guides to golf trips, business travel, meetings and incentives, written by the local Pacific World Travel team.",
       "url": "https://pacificworldtravel.com/journal.html",
       "inLanguage": "en-GB",
@@ -150,130 +150,196 @@
 }
 </script>
 <style>
-@scope (.journal-relaunch) {
-
-:scope{color-scheme:light;--ink:#223831;--paper:#fbf8f1;--white:#fffdf8;--rule:#d2d9cb;--muted:#46574e;--accent:#80502e}
-*{box-sizing:border-box} :scope{background:var(--paper);color:var(--ink);font:1rem/1.65 "DM Sans",Arial,sans-serif}
-a{color:inherit;text-underline-offset:.22em}a:hover{text-decoration-thickness:.15em}
-:where(a,button,input):focus-visible{outline:3px solid var(--accent);outline-offset:4px}
-h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.17;font-weight:500;margin:0 0 .65em}h1{font-size:clamp(2.5rem,6vw,5.3rem);max-width:16ch}h2{font-size:clamp(1.85rem,4vw,2.7rem)}h3{font-size:1.43rem}p{margin:.4rem 0 1rem}
-.wrap{width:min(100% - 2rem,1160px);margin-inline:auto}.site-head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;padding-block:1rem}.brand{font-family:Georgia,serif;font-size:1.3rem;text-decoration:none}.nav{display:flex;flex-wrap:wrap;gap:.5rem 1rem;font-size:.93rem}
-button{font:inherit;cursor:pointer;color:inherit;background:var(--white);padding:.55rem .9rem;border:1px solid var(--rule)}[hidden]{display:none!important}
-.hero{position:relative;background:#21382f;color:white}.hero picture,.hero img{width:100%;height:clamp(390px,48vw,700px)}.hero img{opacity:.72}.hero-body{position:absolute;inset:0;display:grid;align-content:end;padding-bottom:clamp(2rem,6vw,5rem);pointer-events:none}.hero-body h1{text-shadow:0 2px 18px #15291f}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 5%,rgba(18,35,28,.86) 100%);pointer-events:none}.hero-body{z-index:1}
-.eyebrow{font-size:.77rem;font-weight:650;letter-spacing:.11em;text-transform:uppercase}
-section.wrap{padding-block:clamp(1.7rem,4vw,3rem)}figure{margin:0}picture,img{display:block;width:100%}img{height:auto;object-fit:cover;background:#e4e9dd;color:#253d33;font-size:.9rem}figcaption,.metadata{font-size:.82rem;color:var(--muted);margin-top:.5rem}
-.split,.cards{display:grid;gap:1.25rem}.featured,.card,.lead{background:var(--white)}.card-copy,.lead-copy,.cta-copy{padding:1.25rem}.banner{margin-bottom:1.25rem}.banner img{aspect-ratio:16/5;min-height:120px}.card img{aspect-ratio:800/533}.card h3 a{text-decoration:none}.card h3 a:hover{text-decoration:underline}.story-link{font-weight:650}
-.filters{display:flex;gap:.55rem;flex-wrap:wrap;padding-block:1.4rem}.filters [aria-pressed="true"],.action{background:var(--ink);color:white}.action{display:inline-block;padding:.65rem .95rem;text-decoration:none}.gallery{display:grid;grid-auto-flow:column;grid-auto-columns:58%;gap:.65rem;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:.5rem}.gallery figure{scroll-snap-align:start}.gallery img{aspect-ratio:640/427}.cta{background:#e6eadf}.site-foot{padding-block:2rem}
-@media(min-width:620px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery{grid-auto-columns:31%}}
-@media(min-width:850px){.split{grid-template-columns:1fr 1fr;align-items:center}.gallery{grid-auto-columns:1fr}}
-@media(min-width:1000px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}#menu-button{display:none}}
-
-.team-portraits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}.team-portraits img{aspect-ratio:3/4;object-fit:cover;object-position:top}.split figure img{aspect-ratio:16/9}.lead details{margin:0 0 1rem}.lead summary{cursor:pointer;font-weight:650}
+.journal-relaunch {
+  --journal-ink: #263c32;
+  --journal-muted: #4e6054;
+  --journal-rule: #d8d6c8;
+  color: var(--journal-ink);
+  font: 1rem/1.6 "DM Sans", Arial, sans-serif;
+}
+.journal-relaunch .journal-container {
+  width: min(calc(100% - 2.5rem), 1140px);
+  margin-inline: auto;
+}
+.journal-relaunch :is(h1, h2, h3) {
+  color: inherit;
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0;
+}
+.journal-relaunch h1 { font-size: clamp(2.2rem, 4.7vw, 4rem); }
+.journal-relaunch h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.journal-relaunch h3 { font-size: clamp(1.2rem, 2vw, 1.45rem); }
+.journal-relaunch p { margin: 0; color: var(--journal-muted); }
+.journal-relaunch a { color: inherit; text-underline-offset: .24em; }
+.journal-relaunch a:hover { text-decoration: underline; }
+.journal-relaunch :is(a, button, summary):focus-visible {
+  outline: 2px solid #80502e;
+  outline-offset: 4px;
+}
+.journal-relaunch [hidden] { display: none !important; }
+.journal-relaunch :is(figure, picture) { display: block; margin: 0; }
+.journal-relaunch img { display: block; width: 100%; object-fit: cover; background: #e6eadf; }
+.journal-relaunch .journal-intro { background: #eee8dc; padding-block: clamp(1.5rem, 4vw, 3.25rem); }
+.journal-relaunch .intro-layout { display: grid; align-items: center; gap: 1.5rem; }
+.journal-relaunch .intro-copy { display: grid; gap: .85rem; }
+.journal-relaunch .intro-copy p { max-width: 46ch; }
+.journal-relaunch .intro-layout img { aspect-ratio: 2 / 1; height: auto; }
+.journal-relaunch .filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--journal-rule);
+}
+.journal-relaunch .filters button {
+  min-height: 44px;
+  padding: .45rem .85rem;
+  border: 1px solid var(--journal-rule);
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  font: 600 .85rem/1.3 "DM Sans", Arial, sans-serif;
+  cursor: pointer;
+}
+.journal-relaunch .filters button:hover { border-color: var(--journal-ink); }
+.journal-relaunch .filters [aria-pressed="true"] {
+  background: var(--journal-ink);
+  color: #fff;
+  border-color: var(--journal-ink);
+}
+.journal-relaunch .category { padding-block: 1.7rem 2.25rem; }
+.journal-relaunch .category + .category { border-top: 1px solid var(--journal-rule); }
+.journal-relaunch .cards {
+  display: grid;
+  gap: 1.6rem;
+  margin-top: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.journal-relaunch .card { display: flex; flex-direction: column; background: #fffdf8; }
+.journal-relaunch .card img { aspect-ratio: 16 / 9; height: auto; }
+.journal-relaunch .card-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .65rem;
+  padding: 1rem 1.15rem 1.2rem;
+}
+.journal-relaunch .card-copy p { font-size: .92rem; }
+.journal-relaunch .story-link { margin-top: auto; font-size: .875rem; font-weight: 700; }
+.journal-relaunch .journal-planning {
+  display: grid;
+  gap: 1.5rem;
+  margin-block: 1rem 2.75rem;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  background: #e6eadf;
+}
+.journal-relaunch .journal-planning h2 { margin-bottom: .55rem; }
+.journal-relaunch .journal-planning details { margin-bottom: .65rem; }
+.journal-relaunch .journal-planning summary { font-weight: 700; cursor: pointer; }
+.journal-relaunch .journal-planning .action {
+  display: inline-block;
+  margin-top: .8rem;
+  padding: .65rem 1rem;
+  background: var(--journal-ink);
+  color: #fff;
+  font-weight: 600;
+}
+@media (min-width: 760px) {
+  .journal-relaunch .intro-layout { grid-template-columns: 1fr .85fr; gap: 2.5rem; }
+  .journal-relaunch .journal-planning { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+}
+@media (min-width: 950px) {
+  .journal-relaunch .cards:has(.card:nth-of-type(3)) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 570px) {
+  .journal-relaunch .cards { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
 }
 </style>
 </head><body class="journal-page"><header class="site-header"><a class="brand" href="index.html" aria-label="Pacific World Travel home"><span class="brand-mark">PW</span><span class="brand-copy"><strong>PACIFIC WORLD</strong><small>TRAVEL</small></span></a><nav class="desktop-nav" aria-label="Main navigation"><a href="corporate-executive-travel.html">Business Travel</a><a href="golf-holidays-journeys.html">Golf Travel</a><a href="destinations.html">Destinations</a><a href="meetings-conferences.html">MICE & Events</a><a href="journal.html">Journal</a><a href="who-we-are.html">About</a></nav><a class="outline-btn header-cta" href="contact.html">Talk to us</a><button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button></header><main class="journal-relaunch">
-<section class="hero" aria-labelledby="page-title">
-<picture><img src="golf-course-hoiana-shores.jpg" alt="Coastal fairway at Hoiana Shores Golf Club near Hoi An" width="1920" height="900" fetchpriority="high" decoding="async"></picture>
-<div class="wrap hero-body"><p class="eyebrow">Notes from Vietnam</p><h1 id="page-title">Vietnam Golf, Business Travel &amp; Incentive Journal</h1></div>
+<section class="journal-intro" aria-labelledby="page-title">
+  <div class="journal-container intro-layout">
+    <div class="intro-copy">
+      <h1 id="page-title">Vietnam Travel Journal</h1>
+      <p>Local guides to golf in Vietnam, business travel, meetings and incentive trips, written by the Pacific World Travel team.</p>
+    </div>
+    <img src="golf-course-hoiana-shores.jpg" alt="Coastal fairway at Hoiana Shores Golf Club near Hoi An" width="1920" height="900" fetchpriority="high" decoding="async">
+  </div>
 </section>
-<section class="wrap split" aria-labelledby="intro-heading">
-<div><h2 id="intro-heading">Field notes from our Vietnam team</h2><p>Our local team in Vietnam writes the Pacific World Travel Journal for golfers, corporate travel managers, executive assistants and incentive planners. Here you’ll find course comparisons, advice on moving executives between meetings and ideas for smaller company retreats. We look at the details that shape a trip on the ground, from the time a golf transfer takes with bags on board to where a group can meet if an outdoor event moves inside. Use these guides to choose a base, brief your team and decide which experiences are worth making time for.</p></div>
-<div class="team-portraits" aria-label="Meet our local team"><figure><picture><img src="rosie-hoa-duong.jpg" alt="Rosie Hoa Duong" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Rosie Hoa Duong</figcaption></figure><figure><picture><img src="linh-vo.jpg" alt="Linh Vo" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Linh Vo</figcaption></figure><figure><picture><img src="kamala-kieu-dung.jpg" alt="Kamala Kieu Dung" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Kamala Kieu Dung</figcaption></figure></div>
-</section>
-<section class="wrap" aria-labelledby="featured-heading">
-<h2 id="featured-heading">Featured guide</h2><article class="featured split">
-<figure><picture><img src="golf%20courses%20in%20Vietnam.jpg" alt="Golf course landscape in Vietnam" width="800" height="533" loading="lazy" decoding="async"></picture></figure>
-<div class="card-copy"><p class="eyebrow">Golf Travel</p>
-<h3><a href="journal-vietnam-golf-travel-planning-guide.html">Planning a Golf Trip to Vietnam: Seasons, Packing &amp; Tee Times</a></h3>
-<p>Planning a golf trip to Vietnam starts with the region and season. Use this guide to time your rounds, pack for local conditions and book tee times around transfers.</p>
-<p class="metadata">Pacific World Travel Journal</p>
-<a class="story-link" href="journal-vietnam-golf-travel-planning-guide.html">Read the Vietnam golf planning guide <span aria-hidden="true">→</span></a></div>
-</article>
-</section>
-<nav id="filters" class="wrap filters" aria-label="Filter journal articles" hidden>
-<button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="golf" aria-pressed="false">Golf Travel</button><button type="button" data-filter="business" aria-pressed="false">Business Travel</button><button type="button" data-filter="mice" aria-pressed="false">MICE &amp; Incentives</button>
+<nav id="filters" class="journal-container filters" aria-label="Filter journal articles" hidden>
+<button type="button" data-filter="all" aria-pressed="true">All articles</button><button type="button" data-filter="golf" aria-pressed="false">Golf Travel</button><button type="button" data-filter="business" aria-pressed="false">Business Travel</button><button type="button" data-filter="mice" aria-pressed="false">MICE &amp; Incentives</button>
 </nav>
-<section class="wrap category" data-category="golf" aria-labelledby="golf-heading">
+<section class="journal-container category" data-category="golf" aria-labelledby="golf-heading">
 <h2 id="golf-heading">Golf Travel</h2>
-<div class="banner"><figure><picture><img src="golf%20courses%20in%20Vietnam.jpg" alt="Golf course landscape in Vietnam" width="800" height="533" loading="lazy" decoding="async"></picture></figure></div>
 <div class="cards"><!-- CMS GOLF CARDS --><article class="card">
-<figure><picture><img src="Business%20meeting-%20boardroom.jpg" alt="Boardroom prepared for a business meeting" width="800" height="533" loading="lazy" decoding="async"></picture></figure>
-<div class="card-copy"><p class="eyebrow">Golf Travel</p>
-<h3><a href="journal-best-golf-courses-vietnam.html">Best Golf Courses in Vietnam — Six Courses Worth Travelling For</a></h3>
+<figure><picture><img src="golf-course-hoiana-shores.jpg" alt="Coastal fairway at Hoiana Shores Golf Club near Hoi An" width="800" height="533" loading="lazy" decoding="async"></picture></figure>
+<div class="card-copy"><h3><a href="journal-best-golf-courses-vietnam.html">Best Golf Courses in Vietnam — Six Courses Worth Travelling For</a></h3>
 <p>Compare six of the best golf courses in Vietnam, from coastal dunes in Ho Tram and Hoi An to mountain golf near Da Nang and courses within reach of Hanoi.</p>
-<p class="metadata">Pacific World Travel Journal</p>
 <a class="story-link" href="journal-best-golf-courses-vietnam.html">Compare Vietnam’s best golf courses <span aria-hidden="true">→</span></a></div>
 </article><article class="card">
-<figure><picture><img src="media/blog/the-vietage/vietage-cover.webp" alt="The Vietage by Anantara in central Vietnam" width="800" height="533" loading="lazy" decoding="async"></picture></figure>
-<div class="card-copy"><p class="eyebrow">Golf Travel</p>
-<h3><a href="journal-perfect-golf-day-da-nang-hoi-an.html">A Perfect Golf Day in Da Nang &amp; Hoi An</a></h3>
+<figure><picture><img src="golf-da-nang.jpg" alt="A golf course in Da Nang, Vietnam" width="800" height="533" loading="lazy" decoding="async"></picture></figure>
+<div class="card-copy"><h3><a href="journal-perfect-golf-day-da-nang-hoi-an.html">A Perfect Golf Day in Da Nang &amp; Hoi An</a></h3>
 <p>Plan a golf day in Da Nang and Hoi An around an early tee time, lunch close to the course and an unhurried evening in the Ancient Town.</p>
-<p class="metadata">Pacific World Travel Journal</p>
 <a class="story-link" href="journal-perfect-golf-day-da-nang-hoi-an.html">Plan a Da Nang and Hoi An golf day <span aria-hidden="true">→</span></a></div>
 </article><article class="card">
-<figure><picture><img src="golf-course-hoiana-shores.jpg" alt="Coastal fairway at Hoiana Shores Golf Club near Hoi An" width="800" height="533" loading="lazy" decoding="async"></picture></figure>
-<div class="card-copy"><p class="eyebrow">Golf Travel</p>
-<h3><a href="journal-vietnam-golf-travel-planning-guide.html">Planning a Golf Trip to Vietnam: Seasons, Packing &amp; Tee Times</a></h3>
+<figure><picture><img src="golf%20courses%20in%20Vietnam.jpg" alt="Golf course landscape in Vietnam" width="800" height="533" loading="lazy" decoding="async"></picture></figure>
+<div class="card-copy"><h3><a href="journal-vietnam-golf-travel-planning-guide.html">Planning a Golf Trip to Vietnam: Seasons, Packing &amp; Tee Times</a></h3>
 <p>Planning a golf trip to Vietnam starts with the region and season. Use this guide to time your rounds, pack for local conditions and book tee times around transfers.</p>
-<p class="metadata">Pacific World Travel Journal</p>
 <a class="story-link" href="journal-vietnam-golf-travel-planning-guide.html">Read the Vietnam golf planning guide <span aria-hidden="true">→</span></a></div>
 </article></div>
 </section>
-<section class="wrap category" data-category="business" aria-labelledby="business-heading">
+<section class="journal-container category" data-category="business" aria-labelledby="business-heading">
 <h2 id="business-heading">Business Travel</h2>
-<div class="banner"><figure><picture><img src="golf-da-nang.jpg" alt="A golf course in Da Nang, Vietnam" width="800" height="533" loading="lazy" decoding="async"></picture></figure></div>
 <div class="cards"><!-- CMS BUSINESS CARDS --><article class="card">
-<figure><picture><img src="golf%20courses%20in%20Vietnam.jpg" alt="Golf course landscape in Vietnam" width="800" height="533" loading="lazy" decoding="async"></picture></figure>
-<div class="card-copy"><p class="eyebrow">Business Travel</p>
-<h3><a href="journal-luxury-resorts-business-travel-vietnam.html">Where to Stay: Luxury Resorts for Business Travel in Vietnam</a></h3>
+<figure><picture><img src="Four%20Seasons%20Resort%20The%20Nam%20Hai_0.jpg" alt="Four Seasons Resort The Nam Hai near Hoi An" width="800" height="533" loading="lazy" decoding="async"></picture></figure>
+<div class="card-copy"><h3><a href="journal-luxury-resorts-business-travel-vietnam.html">Where to Stay: Luxury Resorts for Business Travel in Vietnam</a></h3>
 <p>Choose luxury resorts for business travel in Vietnam by looking at meeting privacy, transfer time and the spaces executives can use between calls, client appointments and dinners.</p>
-<p class="metadata">Pacific World Travel Journal</p>
 <a class="story-link" href="journal-luxury-resorts-business-travel-vietnam.html">Choose a resort for business travel <span aria-hidden="true">→</span></a></div>
 </article><article class="card">
-<figure><picture><img src="Four%20Seasons%20Resort%20The%20Nam%20Hai_0.jpg" alt="Four Seasons Resort The Nam Hai near Hoi An" width="800" height="533" loading="lazy" decoding="async"></picture></figure>
-<div class="card-copy"><p class="eyebrow">Business Travel</p>
-<h3><a href="journal-corporate-travel-management-vietnam.html">Corporate Travel in Vietnam: The Details That Keep a Trip Running</a></h3>
+<figure><picture><img src="corporate-airport-arrival.jpg" alt="Airport arrival for corporate travel in Vietnam" width="800" height="533" loading="lazy" decoding="async"></picture></figure>
+<div class="card-copy"><h3><a href="journal-corporate-travel-management-vietnam.html">Corporate Travel in Vietnam: The Details That Keep a Trip Running</a></h3>
 <p>This guide to corporate travel in Vietnam covers airport arrivals, hotel choices, meeting logistics and the small decisions that help keep an executive itinerary on schedule.</p>
-<p class="metadata">Pacific World Travel Journal</p>
 <a class="story-link" href="journal-corporate-travel-management-vietnam.html">Plan corporate travel in Vietnam <span aria-hidden="true">→</span></a></div>
 </article></div>
 </section>
-<section class="wrap category" data-category="mice" aria-labelledby="mice-heading">
+<section class="journal-container category" data-category="mice" aria-labelledby="mice-heading">
 <h2 id="mice-heading">MICE &amp; Incentives</h2>
-<div class="banner"><figure><picture><img src="corporate-airport-arrival.jpg" alt="Airport arrival for corporate travel in Vietnam" width="800" height="533" loading="lazy" decoding="async"></picture></figure></div>
 <div class="cards"><!-- CMS MICE CARDS --><article class="card">
 <figure><picture><img src="corporate-meeting.jpg" alt="A corporate meeting room set for delegates" width="800" height="533" loading="lazy" decoding="async"></picture></figure>
-<div class="card-copy"><p class="eyebrow">MICE &amp; Incentives</p>
-<h3><a href="journal-executive-retreats-incentive-trips-vietnam.html">Beyond the Boardroom: Company Retreats and Incentive Travel</a></h3>
+<div class="card-copy"><h3><a href="journal-executive-retreats-incentive-trips-vietnam.html">Beyond the Boardroom: Company Retreats and Incentive Travel</a></h3>
 <p>Explore company retreats and incentive travel in Vietnam, with ideas for focused meetings, shared local experiences and free time that suits the pace of a small group.</p>
-<p class="metadata">Pacific World Travel Journal</p>
 <a class="story-link" href="journal-executive-retreats-incentive-trips-vietnam.html">Explore company retreats and incentives <span aria-hidden="true">→</span></a></div>
 </article><article class="card">
 <figure><picture><img src="media/blog/the-vietage/vietage-cover.webp" alt="The Vietage by Anantara in central Vietnam" width="800" height="533" loading="lazy" decoding="async"></picture></figure>
-<div class="card-copy"><p class="eyebrow">MICE &amp; Incentives</p>
-<h3><a href="journal-the-vietage-incentive-travel-vietnam.html">The Vietage by Anantara: A Luxury Rail Experience for Small Incentive Groups</a></h3>
+<div class="card-copy"><h3><a href="journal-the-vietage-incentive-travel-vietnam.html">The Vietage by Anantara: A Luxury Rail Experience for Small Incentive Groups</a></h3>
 <p>See how The Vietage by Anantara can anchor a Vietnam incentive trip for a small group, linking time in Da Nang or Hoi An with a coastal stay in Quy Nhon.</p>
-<p class="metadata">Pacific World Travel Journal</p>
 <a class="story-link" href="journal-the-vietage-incentive-travel-vietnam.html">Explore The Vietage for small incentive groups <span aria-hidden="true">→</span></a></div>
 </article></div>
 </section>
-<section class="wrap" aria-labelledby="gallery-heading"><h2 id="gallery-heading">On the ground in Vietnam</h2>
-<div class="gallery" tabindex="0" role="region" aria-label="Six photographs from Vietnam programmes">
-<figure><picture><img src="golf-da-nang.jpg" alt="A golf course in Da Nang, Vietnam" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Golf in Da Nang</figcaption></figure><figure><picture><img src="media/blog/the-vietage/candlelit-dinner.webp" alt="Candlelit dinner table at Anantara Quy Nhon Villas" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Dinner at Anantara Quy Nhon Villas</figcaption></figure><figure><picture><img src="corporate-airport-arrival.jpg" alt="Airport arrival for corporate travel in Vietnam" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Airport arrivals</figcaption></figure><figure><picture><img src="corporate-meeting.jpg" alt="A corporate meeting room set for delegates" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Meeting venue</figcaption></figure><figure><picture><img src="Business%20meeting-%20boardroom.jpg" alt="Boardroom prepared for a business meeting" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Boardroom set-up</figcaption></figure><figure><picture><img src="linh-vo.jpg" alt="Linh Vo" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Linh Vo, Operations Manager</figcaption></figure>
-</div></section>
-<section class="wrap" aria-labelledby="checklist-heading"><div class="lead split">
-<figure><picture><img src="danang-hoian.jpg" alt="Coastal scenery in the Da Nang and Hoi An region" width="800" height="533" loading="lazy" decoding="async"></picture></figure>
-<div class="lead-copy"><h2 id="checklist-heading">Get our Vietnam golf and incentive planning checklist</h2>
-<p>Use this checklist to brief your team before you confirm dates or venues.</p>
-<details><summary>Open the planning checklist</summary><ul>
-<li>Confirm dates, travel origins and group size.</li><li>Note handicaps, golf hire needs and plans for non-golfers.</li><li>Hold tee times and meeting space before fixing transfers.</li><li>Ask venues for dining layouts and a wet-weather alternative.</li><li>Confirm pickup points, luggage and cancellation terms.</li>
-</ul></details>
-<a class="story-link" href="mailto:sales@pacificworldtravel.com?subject=Vietnam%20golf%20and%20incentive%20planning">Ask our team about your programme</a></div></div></section>
-<section class="wrap" aria-labelledby="contact-heading"><div class="cta split">
-<div class="cta-copy"><h2 id="contact-heading">Planning a programme in Vietnam?</h2>
-<p>Tell us your dates, group size and priorities. Our team can help shape the itinerary around your meetings, golf or incentive programme.</p>
-<a class="action" href="contact.html">Talk to our Vietnam team</a></div>
-<figure><picture><img src="danang-hoian.jpg" alt="Coastal scenery in the Da Nang and Hoi An region" width="800" height="533" loading="lazy" decoding="async"></picture></figure></div></section>
+<section class="journal-container journal-planning" aria-labelledby="contact-heading">
+  <div>
+    <h2 id="contact-heading">Planning a programme in Vietnam?</h2>
+    <p>Tell us your dates, group size and priorities for your meetings, golf or incentive programme.</p>
+    <a class="action" href="contact.html">Talk to our Vietnam team</a>
+  </div>
+  <div>
+    <details>
+      <summary>Vietnam golf and incentive planning checklist</summary>
+      <ul>
+        <li>Confirm dates, travel origins and group size.</li>
+        <li>Note handicaps, golf hire needs and plans for non-golfers.</li>
+        <li>Hold tee times and meeting space before fixing transfers.</li>
+        <li>Ask venues for dining layouts and a wet-weather alternative.</li>
+        <li>Confirm pickup points, luggage and cancellation terms.</li>
+      </ul>
+    </details>
+    <a class="story-link" href="team.html">Meet our local team</a>
+  </div>
+</section>
 </main><footer><div class="footer-brand"><a class="brand inverse" href="index.html"><span class="brand-mark">PW</span><span class="brand-copy"><strong>PACIFIC WORLD</strong><small>TRAVEL</small></span></a><p>Business travel management and premium golf experiences across Vietnam and Southeast Asia.</p></div><div class="footer-column"><strong>COMPANY</strong><a href="who-we-are.html">About</a><a href="team.html">Our Team</a><a href="journal.html">Journal</a><a href="contact.html">Contact Us</a></div><div class="footer-column"><strong>SERVICES</strong><a href="corporate-executive-travel.html">Business Travel</a><a href="golf-holidays-journeys.html">Golf Travel</a><a href="meetings-conferences.html">MICE & Events</a></div><div class="footer-column"><strong>CONTACT</strong><a href="contact.html">Enquire about a journey</a><small>© 2026 Pacific World Travel. All rights reserved.</small></div></footer><script src="script.js"></script><script src="nav-fix.js"></script><script>
 const filters = document.getElementById('filters');
 const buttons = Array.from(filters.querySelectorAll('button'));
