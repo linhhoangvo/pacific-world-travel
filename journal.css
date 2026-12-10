@@ -8,6 +8,8 @@
   --golf-accent: #78591F;
   --golf-muted: #5C6B63;
   --golf-rule: #E2DDD0;
+  --pw-body-copy: 1.0625rem;
+  --pw-body-leading: 1.65;
   width: min(calc(100% - 2rem), 1060px);
   margin-inline: auto;
   background: var(--golf-cream);
@@ -95,6 +97,7 @@
 .golf-guide-page .golf-article :is(p, li) { font-size: 1.0625rem; line-height: 1.65; }
 .golf-guide-page .golf-article p { max-width: 720px; margin-block: 0 1.1em; }
 .golf-guide-page .golf-article .article-byline {
+  --pw-body-copy: .875rem;
   padding-bottom: .85rem;
   border-bottom: 1px solid var(--golf-rule);
   color: var(--golf-muted);
@@ -141,6 +144,8 @@ html:has(.golf-guide-page) { scroll-behavior: smooth; }
   list-style: none;
 }
 .golf-guide-page .course-facts li {
+  --pw-body-copy: .8125rem;
+  --pw-body-leading: 1.4;
   max-width: 100%;
   padding: .24rem .6rem;
   border: 1px solid #D8D1C0;
@@ -172,7 +177,7 @@ html:has(.golf-guide-page) { scroll-behavior: smooth; }
 .golf-guide-page .table-scroll { overflow-x: auto; margin-bottom: 1.1em; }
 .golf-guide-page .golf-article table { width: 100%; border-collapse: collapse; }
 .golf-guide-page .golf-article :is(th, td) { padding: 10px 12px; vertical-align: top; text-align: left; }
-.golf-guide-page .course-comparison { font-size: .9375rem; }
+.golf-guide-page .course-comparison { --pw-body-copy: .9375rem; font-size: .9375rem; }
 .golf-guide-page .course-comparison :is(thead tr, tbody tr:not(:last-child)) { border-bottom: 1px solid var(--golf-rule); }
 .golf-guide-page .itinerary-table :is(th, td):first-child { width: 80px; white-space: nowrap; }
 @media (max-width: 700px) {
